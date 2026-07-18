@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What courses do you offer?",
+        "answer": "We offer Python, Data Science, AI, Web Development and Cyber Security courses."
+    },
+    {
+        "question": "How can I enroll?",
+        "answer": "You can enroll by filling out the registration form on our website."
+    },
+    {
+        "question": "Do you provide certificates?",
+        "answer": "Yes, every student receives a certificate after successfully completing the course."
+    },
+    {
+        "question": "Are the classes online?",
+        "answer": "Yes, all classes are available online."
+    },
+    {
+        "question": "How can I contact support?",
+        "answer": "You can contact us via email or phone."
+    }
+]
