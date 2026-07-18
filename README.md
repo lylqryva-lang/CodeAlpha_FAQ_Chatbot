@@ -11,3 +11,7 @@ A simple FAQ chatbot built with Python and Streamlit.
 - Python
 - Streamlit
 - RapidFuzz
+
+- ## Screenshot
+
+![FAQ Chatbot](screenshot.png)
